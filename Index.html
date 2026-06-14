@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>За Рая 🇧🇬💜</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+overflow:hidden;
+height:100vh;
+background:linear-gradient(-45deg,#9d4edd,#c77dff,#80ffdb,#ffd6ff);
+background-size:400% 400%;
+animation:bg 15s ease infinite;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.slide{
+display:none;
+position:absolute;
+width:100%;
+height:100%;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:30px;
+animation:fade 1s;
+}
+
+.active{
+display:flex;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.card{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(20px);
+padding:40px;
+border-radius:30px;
+max-width:850px;
+box-shadow:0 0 40px rgba(255,255,255,.4);
+color:white;
+}
+
+h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+p{
+font-size:23px;
+line-height:1.8;
+}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:40px;
+background:white;
+color:#9d4edd;
+font-size:18px;
+cursor:pointer;
+margin-top:25px;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#noBtn{
+position:absolute;
+}
+
+.star{
+position:absolute;
+font-size:22px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-10vh);
+opacity:0;
+}
+}
+
+</style>
+</head>
+<body>
+
+<!-- Slide 1 -->
+
+<div class="slide active">
+<div class="card">
+
+<h1>За Рая 🇧🇬💜</h1>
+
+<p>
+Внимание!<br>
+Тази страница съдържа опасно количество комплименти и глупави шеги. 😆
+</p>
+
+<button onclick="nextSlide()">
+Отвори на свой риск 😂
+</button>
+
+</div>
+</div>
+
+<!-- Slide 2 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>Извънредна новина 📰</h1>
+
+<p>
+Учени потвърдиха, че твоята усмивка причинява щастие. 😌✨
+</p>
+
+<button onclick="nextSlide()">
+Интересно 🤔
+</button>
+
+</div>
+</div>
+
+<!-- Slide 3 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>Твоята доброта 🌷</h1>
+
+<p>
+Да бъдеш толкова мила трябва да бъде незаконно,
+защото караш останалите да изглеждат зле. 😭😂
+</p>
+
+<button onclick="nextSlide()">
+Продължи 😆
+</button>
+
+</div>
+</div>
+
+<!-- Slide 4 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>Официални факти ✅</h1>
+
+<p>
+Смешна ✔️<br>
+Умна ✔️<br>
+Мила ✔️<br>
+Прекрасна ✔️<br>
+Невероятна ✔️
+</p>
+
+<button onclick="nextSlide()">
+Следващо 💜
+</button>
+
+</div>
+</div>
+
+<!-- Slide 5 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>Приятелство 🇮🇳🤝🇧🇬</h1>
+
+<p>
+Разстояние: Далеч 🌍<br>
+Приятелство: Близко ❤️
+</p>
+
+<button onclick="nextSlide()">
+Продължи ✨
+</button>
+
+</div>
+</div>
+
+<!-- Slide 6 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>Много важен въпрос 🐧</h1>
+
+<p>
+Ако случайно се превърна в пингвин...<br><br>
+
+Ще останем ли приятели? 😂
+</p>
+
+<button onclick="nextSlide()">
+Разбира се 🐧
+</button>
+
+<button id="noBtn">
+Не 😏
+</button>
+
+</div>
+</div>
+
+<!-- Slide 7 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>Договор за приятелство 😆</h1>
+
+<p>
+Официално ти е забранено да бъдеш тъжна.<br><br>
+
+Наказание:<br>
+Безкрайни лоши шеги от Ajvesh 😂
+</p>
+
+<button onclick="nextSlide()">
+Приемам 😆
+</button>
+
+</div>
+</div>
+
+<!-- Slide 8 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>Благодаря ти, Рая 💜</h1>
+
+<p>
+
+Обичам твоето чувство за хумор,<br>
+твоята доброта и прекрасната енергия, която носиш. ✨<br><br>
+
+Светът стана малко по-хубав,
+след като те срещнах. ❤️<br><br>
+
+Твоят индийски приятел 🇮🇳
+
+</p>
+
+</div>
+</div>
+
+<script>
+
+let slides=document.querySelectorAll(".slide");
+let current=0;
+
+function nextSlide(){
+
+slides[current].classList.remove("active");
+
+current++;
+
+if(current<slides.length){
+slides[current].classList.add("active");
+}
+
+}
+
+/* Running No Button */
+
+let noBtn=document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+
+noBtn.style.left=Math.random()*80+"vw";
+noBtn.style.top=Math.random()*80+"vh";
+
+});
+
+
+/* Floating Stars */
+
+setInterval(()=>{
+
+let star=document.createElement("div");
+
+star.classList.add("star");
+
+star.innerHTML=["✨","💜","⭐","🌸","😂"][Math.floor(Math.random()*5)];
+
+star.style.left=Math.random()*100+"vw";
+
+star.style.fontSize=(20+Math.random()*20)+"px";
+
+document.body.appendChild(star);
+
+setTimeout(()=>{
+star.remove();
+},8000);
+
+},400);
+
+</script>
+
+</body>
+</html>
